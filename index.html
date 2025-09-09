@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Frontend Mentor | [chat-app-illustration-master]</title>
+</head>
+<body>
+    <main class="app app--row">
+        <div class="app__wrapper"> <!--card1 -->
+            <div class="phone-shell">
+                <div class="chat-interface">
+                    <header class="chat-interface__header">
+                        <div class="chat-header__notch">
+                            <span></span>
+                        </div>
+                        <div class="chat-header__nav">
+                            <div class="chat-header__center">
+                                <i class="fa-solid fa-angle-left"></i>
+                                <img src="images/avatar.jpg" alt="avatar" class="chat-header__photo">
+                                <div class="chat-header__details">
+                                    <h5>Samuel Green</h5>
+                                    <p>Available to Walk</p>
+                                </div>
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                            </div>
+                        </div>
+                    </header>
+
+                    <section class="chat-interface__body">
+                        <div class="messages">
+                           <div class="message--recieved">
+                                <p>That sounds great. I’d be happy with that.</p>
+                           </div>
+                           <div class="message--recieved">
+                                <p>Could you send over some pictures of your dog, please?</p>
+                           </div>
+                           <div class="message__images message--send">
+                               <img src="images/dog-image-1.jpg" alt="a dog" class="message__image"> 
+                               <img src="images/dog-image-2.jpg" alt="a dog in the wild" class="message__image">
+                               <img src="images/dog-image-3.jpg" alt="a playing dog" class="message__image">
+                           </div>
+                           <div class="message--send message--sent">
+                                <P>Here are a few pictures. She’s a happy girl!</P>
+                           </div>
+                           <div class="message--send message--sent">
+                                <P>Can you make it?</P>
+                           </div>
+                           <div class="message message--recieved">
+                                <p>She looks so happy! The time we discussed works. How long shall I take her out for?</p>
+                           </div>
+                           <div class="message__actions">
+                                <button class="message__actions--btn">
+                                    <span class="btn__text">
+                                        <i class="far fa-circle"></i>
+                                         30 minute walk
+                                    </span>
+                                    <span class="btn__price">$29</span>
+                                </button>
+                                <button class="message__actions--btn">
+                                    <span class="btn__text">
+                                        <i class="far fa-circle"></i>
+                                        1 hour walk
+                                    </span>
+                                    <span class="btn__price">$49</span>
+                                </button>
+                           </div> 
+                        </div>
+                        <form action="post" class="chat-interface__footer">
+                            <div class="chat-form__input-group">
+                                <textarea id="message" placeholder="Type a message" ></textarea>
+                                <button class="chat-form__send-btn"><i class="fa-solid fa-angle-right"></i></button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <section class="app__section">
+            <div class="container">
+                <h1>Simple booking</h1>
+                <p>Stay in touch with our dog walkers through the chat interface. This makes it easy to 
+                discuss arrangements and make bookings. Once the  walk has been completed you can rate 
+                 your walker and book again all through the chat.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <div class="attribution">
+      <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">HENRY</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
